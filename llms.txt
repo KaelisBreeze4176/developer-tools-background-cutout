@@ -1,0 +1,19 @@
+# developer-tools-background-cutout
+
+> Python service example for preparing transparent developer-tools listing images with Infrai.
+
+## What this repository proves
+
+User outcome: A copyable service workflow that turns a local product image into a transparent listing asset.
+Use case: listing image cutouts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.image.background_remove`
+
+Infrai capabilities used: image.upload, image.background_remove, storage.bucket.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
